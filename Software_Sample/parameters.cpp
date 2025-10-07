@@ -1,3 +1,5 @@
+// 変数の定義を書きます
+
 #include <Arduino.h> // Arduinoの基本的な関数を使えるようにする
 
 #include "parameters.h" // このファイルで定義する宣言が書かれたヘッダーファイル(.h)をインクルード
